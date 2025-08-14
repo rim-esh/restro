@@ -1,0 +1,36 @@
+{
+    "carousel": [
+        {
+            "image": "images/momo-platter.webp",
+            "title": "Momo Platter",
+            "description": "Our signature Himalayan dumplings with spicy dipping sauce"
+        },
+        {
+            "image": "images/thali-set.jpg",
+            "title": "Thali Set",
+            "description": "Traditional Nepali meal with a variety of flavors"
+        },
+        {
+            "image": "images/butter-chicken.jpg",
+            "title": "Butter Chicken",
+            "description": "Creamy Indian classic with tender chicken"
+        }
+    ],
+    "offers": [
+        {
+            "title": "Weekday Lunch Special",
+            "description": "Enjoy 15% off all lunch items from Monday to Friday, 11am-3pm.",
+            "validUntil": "December 31, 2023"
+        },
+        {
+            "title": "Family Combo Deal",
+            "description": "Order any family combo and get 2 free drinks and a dessert.",
+            "validUntil": "December 31, 2023"
+        },
+        {
+            "title": "Happy Hour",
+            "description": "50% off selected appetizers and drinks every weekday from 4pm-6pm.",
+            "validUntil": "December 31, 2023"
+        }
+    ]
+}

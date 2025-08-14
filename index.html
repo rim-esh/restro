@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital menu for Taste of Himalayas - Authentic Nepali, Indian, and Continental cuisine">
+    <meta name="keywords" content="restaurant, menu, Nepali food, Indian food, Chinese food, Continental food, digital menu">
+    <title>Taste of Himalayas - Digital Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <!-- <div class="logo">Taste of <span>Himalayas</span></div> -->
+            <div class="logo"><img src="images/logo.jpg" width="400px" alt="Taste of Himalayas"></span></div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#special-offers">Special Offers</a></li>
+                    <li><a href="#qr-codes">QR Codes</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Authentic Himalayan Cuisine</h1>
+            <p>Experience the rich flavors of Nepal, India, and beyond with our carefully crafted dishes made from traditional recipes and fresh ingredients.</p>
+            <a href="#menu" class="btn">View Menu</a>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="carousel">
+            <div class="carousel-inner" id="carouselInner"></div>
+            <button class="carousel-control prev" id="prevBtn">&#10094;</button>
+            <button class="carousel-control next" id="nextBtn">&#10095;</button>
+            <div class="carousel-indicators" id="carouselIndicators"></div>
+        </div>
+
+        <div class="search-filter">
+            <h2 class="section-title">Find Your Favorite Dish</h2>
+            <div class="filter-grid">
+                <div class="filter-group">
+                    <label for="search">Search by Name</label>
+                    <input type="text" id="search" placeholder="Enter dish name...">
+                </div>
+                <div class="filter-group">
+                    <label for="category">Filter by Category</label>
+                    <select id="category">
+                        <option value="all">All Categories</option>
+                        <option value="nepali">Nepali</option>
+                        <option value="indian">Indian</option>
+                        <option value="chinese">Chinese</option>
+                        <option value="continental">Continental</option>
+                        <option value="combo">Combo Sets</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="price">Filter by Price</label>
+                    <select id="price">
+                        <option value="all">All Prices</option>
+                        <option value="0-10">Under $10</option>
+                        <option value="10-20">$10 - $20</option>
+                        <option value="20-30">$20 - $30</option>
+                        <option value="30+">Over $30</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sort">Sort By</label>
+                    <select id="sort">
+                        <option value="default">Default</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                        <option value="name-asc">Name: A-Z</option>
+                        <option value="name-desc">Name: Z-A</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <section class="menu-section" id="menu">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-grid" id="menuGrid"></div>
+        </section>
+
+        <section class="special-offers" id="special-offers">
+            <div class="container">
+                <h2 class="section-title" style="color: white;">Special Offers</h2>
+                <div class="offers-grid" id="offersGrid"></div>
+            </div>
+        </section>
+
+        <section class="qr-section" id="qr-codes">
+            <h2 class="section-title">Table QR Codes</h2>
+            <p>Scan the QR code at your table to access our digital menu</p>
+            <div class="qr-container" id="qrContainer"></div>
+        </section>
+    </div>
+
+
+<section class="feedback-section" id="feedback">
+    <div class="container">
+        <h2 class="section-title">Your Feedback</h2>
+        <form id="feedbackForm" class="feedback-form" action="https://formsubmit.co/theyyhimalyanrestro@gmail.com" method="POST">
+            <!-- Custom Email Settings -->
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_subject" value="New Feedback from {{name}} - Taste of Himalayas">
+            <input type="hidden" name="_autoresponse" value="Thank you {{name}} for your feedback! We'll contact you soon.">
+            <input type="hidden" name="_replyto" value="{{email}}">
+            <input type="hidden" name="_next" value="https://www.narayanpandey.com.np/thank-you">
+            <input type="hidden" name="_captcha" value="false">
+            
+            <!-- Custom Branding -->
+            <input type="hidden" name="_email.company" value="Narayan Pandey Web Solutions">
+            <input type="hidden" name="_email.url" value="www.narayanpandey.com.np">
+            <input type="hidden" name="_email.text" value="Developed by Narayan Pandey">
+            
+            <!-- Honeypot Field -->
+            <input type="text" name="_honey" style="display:none">
+            
+            <!-- Form Fields -->
+            <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+                <label for="phone">Phone</label>
+                <input type="tel" id="phone" name="phone" required>
+            </div>
+            <div class="form-group">
+                <label for="rating">Rating</label>
+                <select id="rating" name="rating" required>
+                    <option value="">Select rating</option>
+                    <option value="5">★★★★★ Excellent</option>
+                    <option value="4">★★★★ Good</option>
+                    <option value="3">★★★ Average</option>
+                    <option value="2">★★ Below Average</option>
+                    <option value="1">★ Poor</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn">Submit Feedback</button>
+            <div id="formMessage" class="form-message"></div>
+        </form>
+    </div>
+</section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Himalayan St, Foodville</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@tasteofhimalayas.com</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Opening Hours</h3>
+                    <ul>
+                        <li>Monday - Friday: 11am - 10pm</li>
+                        <li>Saturday: 11am - 11pm</li>
+                        <li>Sunday: 12pm - 9pm</li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-yelp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> Taste of Himalayas. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+    <script src="js/carousel.js"></script>
+    <script src="js/menu.js"></script>
+    <script src="js/offers.js"></script>
+    <script src="js/qrcodes.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/feedback.js"></script>
+</body>
+</html>
